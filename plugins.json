@@ -101,6 +101,26 @@
     "name": "PusatFilm"
   },
   {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.tokusatsuindo.com&sz=%size%",
+    "fileHash": "sha256-5319683b2aa74bd9b69e800561b4689de0941b80ed2e9c4af8d95ba9a2d597c0",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 37763,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 1,
+    "internalName": "TokusatsuIndo",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/TokusatsuIndo.cs3",
+    "name": "TokusatsuIndo"
+  },
+  {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
     "status": 1,
     "version": 25,
@@ -753,7 +773,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2305141,
+    "fileSize": 2307031,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -766,7 +786,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-cbe7af2fda9f6783d29b441481f604eaeae2a99647f8ffa2d1c4504870c71299"
+    "fileHash": "sha256-31e66da9e07bb55de84eb9b850e478c68204a496736129e5a821d63908c6856a"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SuperStream.cs3",
