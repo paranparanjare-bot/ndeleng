@@ -61,10 +61,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://themoviebox.org&sz=%size%",
-    "fileHash": "sha256-4a90ea3962d7dea254c117237f9c12ffa64c1123281e2b8568eaf1eea9221b67",
+    "fileHash": "sha256-ec550df106377823ef3a35a44a1b2cdd827e3b881b9c795ffe44904b9b5bfe15",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
-    "fileSize": 37320,
+    "fileSize": 39615,
     "status": 1,
     "language": "id",
     "authors": [
@@ -75,7 +75,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 4,
+    "version": 5,
     "internalName": "MovieBox",
     "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/MovieBox.cs3",
     "name": "MovieBox"
@@ -568,6 +568,27 @@
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/MicroTV.png",
     "apiVersion": 1,
     "fileHash": "sha256-d23c8365b83e0d9cad8655566a65a78ae78d7a10a410ce9fc1de73fe29cba34d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBlast.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "MovieBlast",
+    "internalName": "MovieBlast",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "MovieBlast App",
+    "fileSize": 196245,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "te",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/movieblast.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-8998a1534ff986421493691e243c7123607634c4281014109ed8e885540be936"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBoxProvider.cs3",
